@@ -1,0 +1,12 @@
+body{
+     background-image: url("images/img1.jpg");
+     text-align: center;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     color: black;
+     
+}
+table{
+    margin: auto;
+}
